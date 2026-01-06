@@ -1,0 +1,19 @@
+[project]
+name = "codeana"
+version = "0.1.0"
+description = "A tool for analyzing ASTs in C++ and Python code"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    {name = "Ji Xue", email = "zangqiu613@hotmail.com"},
+]
+dependencies = [
+    "clang>=14.0.0",
+]
+
+[project.scripts]
+codeana = "main:main"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"

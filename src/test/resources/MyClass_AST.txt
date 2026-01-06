@@ -1,0 +1,110 @@
+=== AST Dump ===
+CursorKind.TRANSLATION_UNIT - 'MyClass.cpp' - 'MyClass.cpp' - Location: <unknown>
+  CursorKind.CLASS_DECL - 'MyClass' - 'MyClass' - Location: ./MyClass.h:5:7
+    CursorKind.FIELD_DECL - 'value' - 'value' - Location: ./MyClass.h:6:9
+    CursorKind.FIELD_DECL - 'data' - 'data' - Location: ./MyClass.h:7:12
+    CursorKind.CXX_ACCESS_SPEC_DECL - '' - '' - Location: ./MyClass.h:8:1
+    CursorKind.CONSTRUCTOR - 'MyClass' - 'MyClass(int, double)' - Location: ./MyClass.h:9:5
+      CursorKind.PARM_DECL - 'v' - 'v' - Location: ./MyClass.h:9:17
+      CursorKind.PARM_DECL - 'd' - 'd' - Location: ./MyClass.h:9:27
+    CursorKind.CXX_METHOD - 'getValue' - 'getValue()' - Location: ./MyClass.h:10:9
+    CursorKind.CXX_METHOD - 'setValue' - 'setValue(int)' - Location: ./MyClass.h:11:10
+      CursorKind.PARM_DECL - 'v' - 'v' - Location: ./MyClass.h:11:23
+    CursorKind.CXX_METHOD - 'processData' - 'processData()' - Location: ./MyClass.h:12:10
+    CursorKind.CXX_METHOD - 'calculate' - 'calculate(int)' - Location: ./MyClass.h:13:9
+      CursorKind.PARM_DECL - 'input' - 'input' - Location: ./MyClass.h:13:23
+  CursorKind.CLASS_DECL - 'IProcessor' - 'IProcessor' - Location: ./MyClass.h:16:7
+    CursorKind.CXX_ACCESS_SPEC_DECL - '' - '' - Location: ./MyClass.h:17:1
+    CursorKind.DESTRUCTOR - '~IProcessor' - '~IProcessor()' - Location: ./MyClass.h:18:13
+      CursorKind.COMPOUND_STMT - '' - '' - Location: ./MyClass.h:18:35
+    CursorKind.CXX_METHOD - 'process' - 'process()' - Location: ./MyClass.h:19:18
+    CursorKind.CXX_METHOD - 'getResult' - 'getResult()' - Location: ./MyClass.h:20:17
+  CursorKind.CLASS_DECL - 'ConcreteProcessor' - 'ConcreteProcessor' - Location: ./MyClass.h:23:7
+    CursorKind.CXX_BASE_SPECIFIER - 'class IProcessor' - 'class IProcessor' - Location: ./MyClass.h:23:34
+      CursorKind.TYPE_REF - 'class IProcessor' - 'class IProcessor' - Location: ./MyClass.h:23:34
+    CursorKind.FIELD_DECL - 'status' - 'status' - Location: ./MyClass.h:24:9
+    CursorKind.CXX_ACCESS_SPEC_DECL - '' - '' - Location: ./MyClass.h:25:1
+    CursorKind.CXX_METHOD - 'process' - 'process()' - Location: ./MyClass.h:26:10
+      CursorKind.CXX_OVERRIDE_ATTR - '' - '' - Location: ./MyClass.h:26:20
+    CursorKind.CXX_METHOD - 'getResult' - 'getResult()' - Location: ./MyClass.h:27:9
+      CursorKind.CXX_OVERRIDE_ATTR - '' - '' - Location: ./MyClass.h:27:27
+  CursorKind.CONSTRUCTOR - 'MyClass' - 'MyClass(int, double)' - Location: MyClass.cpp:4:10
+    CursorKind.TYPE_REF - 'class MyClass' - 'class MyClass' - Location: MyClass.cpp:4:1
+    CursorKind.PARM_DECL - 'v' - 'v' - Location: MyClass.cpp:4:22
+    CursorKind.PARM_DECL - 'd' - 'd' - Location: MyClass.cpp:4:32
+    CursorKind.MEMBER_REF - 'value' - 'value' - Location: MyClass.cpp:4:37
+    CursorKind.UNEXPOSED_EXPR - 'v' - 'v' - Location: MyClass.cpp:4:43
+      CursorKind.DECL_REF_EXPR - 'v' - 'v' - Location: MyClass.cpp:4:43
+    CursorKind.MEMBER_REF - 'data' - 'data' - Location: MyClass.cpp:4:47
+    CursorKind.UNEXPOSED_EXPR - 'd' - 'd' - Location: MyClass.cpp:4:52
+      CursorKind.DECL_REF_EXPR - 'd' - 'd' - Location: MyClass.cpp:4:52
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:4:55
+  CursorKind.CXX_METHOD - 'getValue' - 'getValue()' - Location: MyClass.cpp:6:14
+    CursorKind.TYPE_REF - 'class MyClass' - 'class MyClass' - Location: MyClass.cpp:6:5
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:6:31
+      CursorKind.RETURN_STMT - '' - '' - Location: MyClass.cpp:7:5
+        CursorKind.UNEXPOSED_EXPR - 'value' - 'value' - Location: MyClass.cpp:7:12
+          CursorKind.MEMBER_REF_EXPR - 'value' - 'value' - Location: MyClass.cpp:7:12
+  CursorKind.CXX_METHOD - 'setValue' - 'setValue(int)' - Location: MyClass.cpp:10:15
+    CursorKind.TYPE_REF - 'class MyClass' - 'class MyClass' - Location: MyClass.cpp:10:6
+    CursorKind.PARM_DECL - 'v' - 'v' - Location: MyClass.cpp:10:28
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:10:31
+      CursorKind.BINARY_OPERATOR - '' - '' - Location: MyClass.cpp:11:5
+        CursorKind.MEMBER_REF_EXPR - 'value' - 'value' - Location: MyClass.cpp:11:5
+        CursorKind.UNEXPOSED_EXPR - 'v' - 'v' - Location: MyClass.cpp:11:13
+          CursorKind.DECL_REF_EXPR - 'v' - 'v' - Location: MyClass.cpp:11:13
+  CursorKind.CXX_METHOD - 'processData' - 'processData()' - Location: MyClass.cpp:14:15
+    CursorKind.TYPE_REF - 'class MyClass' - 'class MyClass' - Location: MyClass.cpp:14:6
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:14:29
+      CursorKind.COMPOUND_ASSIGNMENT_OPERATOR - '' - '' - Location: MyClass.cpp:15:5
+        CursorKind.MEMBER_REF_EXPR - 'data' - 'data' - Location: MyClass.cpp:15:5
+        CursorKind.FLOATING_LITERAL - '' - '' - Location: MyClass.cpp:15:13
+      CursorKind.IF_STMT - '' - '' - Location: MyClass.cpp:16:5
+        CursorKind.BINARY_OPERATOR - '' - '' - Location: MyClass.cpp:16:9
+          CursorKind.UNEXPOSED_EXPR - 'value' - 'value' - Location: MyClass.cpp:16:9
+            CursorKind.MEMBER_REF_EXPR - 'value' - 'value' - Location: MyClass.cpp:16:9
+          CursorKind.INTEGER_LITERAL - '' - '' - Location: MyClass.cpp:16:17
+        CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:16:20
+          CursorKind.COMPOUND_ASSIGNMENT_OPERATOR - '' - '' - Location: MyClass.cpp:17:9
+            CursorKind.MEMBER_REF_EXPR - 'data' - 'data' - Location: MyClass.cpp:17:9
+            CursorKind.FLOATING_LITERAL - '' - '' - Location: MyClass.cpp:17:17
+  CursorKind.CXX_METHOD - 'calculate' - 'calculate(int)' - Location: MyClass.cpp:21:14
+    CursorKind.TYPE_REF - 'class MyClass' - 'class MyClass' - Location: MyClass.cpp:21:5
+    CursorKind.PARM_DECL - 'input' - 'input' - Location: MyClass.cpp:21:28
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:21:35
+      CursorKind.DECL_STMT - '' - '' - Location: MyClass.cpp:22:5
+        CursorKind.VAR_DECL - 'temp' - 'temp' - Location: MyClass.cpp:22:9
+          CursorKind.BINARY_OPERATOR - '' - '' - Location: MyClass.cpp:22:16
+            CursorKind.UNEXPOSED_EXPR - 'value' - 'value' - Location: MyClass.cpp:22:16
+              CursorKind.MEMBER_REF_EXPR - 'value' - 'value' - Location: MyClass.cpp:22:16
+            CursorKind.INTEGER_LITERAL - '' - '' - Location: MyClass.cpp:22:24
+      CursorKind.DECL_STMT - '' - '' - Location: MyClass.cpp:23:5
+        CursorKind.VAR_DECL - 'temp2' - 'temp2' - Location: MyClass.cpp:23:12
+          CursorKind.BINARY_OPERATOR - '' - '' - Location: MyClass.cpp:23:20
+            CursorKind.UNEXPOSED_EXPR - 'data' - 'data' - Location: MyClass.cpp:23:20
+              CursorKind.MEMBER_REF_EXPR - 'data' - 'data' - Location: MyClass.cpp:23:20
+            CursorKind.UNEXPOSED_EXPR - 'input' - 'input' - Location: MyClass.cpp:23:27
+              CursorKind.UNEXPOSED_EXPR - 'input' - 'input' - Location: MyClass.cpp:23:27
+                CursorKind.DECL_REF_EXPR - 'input' - 'input' - Location: MyClass.cpp:23:27
+      CursorKind.RETURN_STMT - '' - '' - Location: MyClass.cpp:24:5
+        CursorKind.BINARY_OPERATOR - '' - '' - Location: MyClass.cpp:24:12
+          CursorKind.CXX_STATIC_CAST_EXPR - '' - '' - Location: MyClass.cpp:24:12
+            CursorKind.UNEXPOSED_EXPR - 'temp2' - 'temp2' - Location: MyClass.cpp:24:29
+              CursorKind.UNEXPOSED_EXPR - 'temp2' - 'temp2' - Location: MyClass.cpp:24:29
+                CursorKind.DECL_REF_EXPR - 'temp2' - 'temp2' - Location: MyClass.cpp:24:29
+          CursorKind.UNEXPOSED_EXPR - 'temp' - 'temp' - Location: MyClass.cpp:24:38
+            CursorKind.DECL_REF_EXPR - 'temp' - 'temp' - Location: MyClass.cpp:24:38
+  CursorKind.CXX_METHOD - 'process' - 'process()' - Location: MyClass.cpp:27:25
+    CursorKind.CXX_OVERRIDE_ATTR - '' - '' - Location: ./MyClass.h:26:20
+    CursorKind.TYPE_REF - 'class ConcreteProcessor' - 'class ConcreteProcessor' - Location: MyClass.cpp:27:6
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:27:35
+      CursorKind.UNARY_OPERATOR - '' - '' - Location: MyClass.cpp:28:5
+        CursorKind.MEMBER_REF_EXPR - 'status' - 'status' - Location: MyClass.cpp:28:5
+  CursorKind.CXX_METHOD - 'getResult' - 'getResult()' - Location: MyClass.cpp:31:24
+    CursorKind.CXX_OVERRIDE_ATTR - '' - '' - Location: ./MyClass.h:27:27
+    CursorKind.TYPE_REF - 'class ConcreteProcessor' - 'class ConcreteProcessor' - Location: MyClass.cpp:31:5
+    CursorKind.COMPOUND_STMT - '' - '' - Location: MyClass.cpp:31:42
+      CursorKind.RETURN_STMT - '' - '' - Location: MyClass.cpp:32:5
+        CursorKind.UNEXPOSED_EXPR - 'status' - 'status' - Location: MyClass.cpp:32:12
+          CursorKind.MEMBER_REF_EXPR - 'status' - 'status' - Location: MyClass.cpp:32:12
+=== End of AST Dump ===
